@@ -27,7 +27,7 @@ const PROJECTS = {
     tags: ["ESP32", "Business card PCB", "Embedded"]
   },
    esp32test: {
-  title: "ESP32 test project",
+  title: "ESP33 test project",
   category: "PCB design / Embedded hardware",
   image: "assets/esp32-card.svg",
   overview: "Replace this with your full project description.",
