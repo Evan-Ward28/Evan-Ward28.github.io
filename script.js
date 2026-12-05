@@ -37,7 +37,7 @@ const PROJECTS = {
     "Describe your testing and results."
   ],
   tags: ["ESP32", "PCB layout", "Embedded"]
-},
+  },
 };
 
 const dialog = document.querySelector("#detail-dialog");
