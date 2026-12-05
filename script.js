@@ -11,12 +11,12 @@ const PORTFOLIO = {
 
 const PROJECTS = {
   baja: {
-    title: "Ba SAE drivetrain DAQ PCB",
+    title: "Baja SAE drivetrain DAQ PCB",
     category: "PCB design / Data acquisition",
     image: "assets/baja-board.svg",
     overview: "A drivetrain data acquisition PCB project for Baja SAE. This portfolio entry is ready for your actual design decisions, documentation, and test results.",
     prompts: ["Your role and the drivetrain measurements the board was designed to collect.", "The sensor interfaces, controller, power architecture, and PCB constraints you actually used.", "Photos, schematics, and verified bench or vehicle test results."],
-    tags: ["PCB design", "Data acquisition", "Baja SA"]
+    tags: ["PCB design", "Data acquisition", "Baja SAE"]
   },
   esp32: {
     title: "ESP32 business card PCB",
@@ -30,14 +30,14 @@ const PROJECTS = {
   title: "ESP32 test project",
   category: "PCB design / Embedded hardware",
   image: "assets/esp32-card.svg",
-  overview: "Replace this with your new project's full description.",
+  overview: "Replace this with your full project description.",
   prompts: [
     "Describe your role in the project.",
     "Explain your hardware and design decisions.",
     "Describe your testing and results."
   ],
-    tags: ["ESP32", "PCB layout", "Embedded"]
-  },
+  tags: ["ESP32", "PCB layout", "Embedded"]
+},
 };
 
 const dialog = document.querySelector("#detail-dialog");
