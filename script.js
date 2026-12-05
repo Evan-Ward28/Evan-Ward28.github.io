@@ -1,12 +1,12 @@
 /* PERSONALIZE HERE. Empty values intentionally keep unverified links inactive.
-   Use your real email, complete https:// profile URLs, and a relative PDF path.
+   Use your real email, complete https:// profile URLs, and a résumé URL or relative PDF path.
    Example resumePath after adding a file: "assets/resume.pdf". */
 const PORTFOLIO = {
-  name: "Your Name",
-  email: "",
-  linkedin: "",
-  github: "",
-  resumePath: ""
+  name: "Evan Ward",
+  email: "Evanc.ward@outlook.com",
+  linkedin: "https://www.linkedin.com/in/evan-ward-a74489250/",
+  github: "https://github.com/Evan-Ward28",
+  resumePath: "https://canva.link/o2mm9c27pirqjzd"
 };
 
 const PROJECTS = {
@@ -32,7 +32,13 @@ const dialog = document.querySelector("#detail-dialog");
 const content = document.querySelector("#dialog-content");
 let returnFocus;
 const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
-const safeURL = value => { try { const url = new URL(value, location.href); return ["https:", "http:"].includes(url.protocol) ? url.href : null; } catch { return null; } };
+const safeURL = value => {
+  if (typeof value !== "string" || !value.trim()) return null;
+  try {
+    const url = new URL(value.trim(), document.baseURI);
+    return ["https:", "http:"].includes(url.protocol) ? url.href : null;
+  } catch { return null; }
+};
 const hasEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(PORTFOLIO.email);
 
 document.querySelectorAll("[data-name]").forEach(node => { node.textContent = PORTFOLIO.name; });
