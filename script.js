@@ -27,7 +27,7 @@ const PROJECTS = {
     tags: ["ESP32", "Business card PCB", "Embedded"]
   },
    esp32test: {
-  title: "ESP33 test project",
+  title: "ESP32 test project",
   category: "PCB design / Embedded hardware",
   image: "assets/esp32-card.svg",
   overview: "Replace this with your full project description.",
@@ -37,6 +37,15 @@ const PROJECTS = {
     "Describe your testing and results."
   ],
   tags: ["ESP32", "PCB layout", "Embedded"]
+  },
+
+  baja1: {
+    title: "Baja SAE drivetrain DAQ PCB",
+    category: "PCB design / Data acquisition",
+    image: "assets/baja-board.svg",
+    overview: "A drivetrain data acquisition PCB project for Baja SAE. This portfolio entry is ready for your actual design decisions, documentation, and test results.",
+    prompts: ["Your role and the drivetrain measurements the board was designed to collect.", "The sensor interfaces, controller, power architecture, and PCB constraints you actually used.", "Photos, schematics, and verified bench or vehicle test results."],
+    tags: ["PCB design", "Data acquisition", "Baja SAE"]
   },
 };
 

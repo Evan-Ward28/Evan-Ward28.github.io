@@ -68,43 +68,78 @@
           <button class="project-art esp-art" type="button" data-project="esp32" aria-label="View ESP32 business card PCB project"><span class="image-label">PCB / EMBEDDED</span><img src="assets/esp32-card.svg" alt="Placeholder illustration of an ESP32 business card PCB" width="660" height="400" loading="lazy"><span class="image-caption">Illustrative placeholder</span><span class="art-plus" aria-hidden="true">+</span></button>
           <div class="project-body"><div><p class="project-kicker">Compact hardware · PCB design</p><h3><button type="button" data-project="esp32">ESP32 business card PCB</button></h3><p>An ESP32 business card PCB that puts embedded hardware in a pocket-sized format.</p><div class="tags"><span>ESP32</span><span>PCB layout</span><span>Embedded</span></div></div><button class="project-open" type="button" data-project="esp32">View project <span aria-hidden="true">+</span></button></div>
         </article>
-        <!-- HTML tab: place inside <div class="project-grid"> -->
-<article class="project-card" data-categories="pcb embedded">
-  <button class="project-art esp-art" type="button"
-          data-project="esp32test"
-          aria-label="View ESP32 test project">
-    <span class="image-label">PCB / EMBEDDED</span>
-    <img src="assets/esp32-card.svg"
-         alt="Placeholder illustration of an ESP32 PCB"
-         width="660" height="400" loading="lazy">
-    <span class="image-caption">Illustrative placeholder</span>
-    <span class="art-plus" aria-hidden="true">+</span>
-  </button>
 
-  <div class="project-body">
-    <div>
-      <p class="project-kicker">Embedded hardware · PCB design</p>
+          <!-- Follow this template for adding new project cards -->
+        <article class="project-card" data-categories="pcb embedded">
+          <button class="project-art esp-art" type="button"
+                  data-project="esp32test"
+                  aria-label="View ESP32 test project">
+            <span class="image-label">PCB / EMBEDDED</span>
+            <img src="assets/esp32-card.svg"
+                alt="Placeholder illustration of an ESP32 PCB"
+                width="660" height="400" loading="lazy">
+            <span class="image-caption">Illustrative placeholder</span>
+            <span class="art-plus" aria-hidden="true">+</span>
+          </button>
 
-      <h3>
-        <button type="button" data-project="esp32test">
-          ESP32 test project
+          <div class="project-body">
+            <div>
+              <p class="project-kicker">Embedded hardware · PCB design</p>
+
+              <h3>
+                <button type="button" data-project="esp32test">
+                  ESP32 test project
+                </button>
+              </h3>
+
+              <p>Replace this with your short project description.</p>
+
+              <div class="tags">
+                <span>ESP32</span>
+                <span>PCB layout</span>
+                <span>Embedded</span>
+              </div>
+            </div>
+
+            <button class="project-open" type="button" data-project="esp32test">
+              View project <span aria-hidden="true">+</span>
+            </button>
+          </div>
+        </article>
+        <!-- The matching project key in script.js must also be BAJA1. -->
+    <article class="project-card" data-categories="pcb embedded">
+      <button class="project-art baja-art" type="button"
+              data-project="BAJA1"
+              aria-label="View BAJA1 project">
+        <span class="image-label">PCB / DATA ACQUISITION</span>
+        <img src="assets/baja-board.svg"
+            alt="Placeholder illustration of a drivetrain data acquisition board"
+            width="800" height="470" loading="lazy">
+        <span class="image-caption">Illustrative placeholder</span>
+        <span class="art-plus" aria-hidden="true">+</span>
+      </button>
+
+      <div class="project-body">
+        <div>
+          <p class="project-kicker">Baja SAE · Embedded hardware</p>
+          <h3>
+            <button type="button" data-project="BAJA1">BAJA1</button>
+          </h3>
+          <p>A custom PCB project centered on data acquisition for the Baja SAE drivetrain.</p>
+          <div class="tags">
+            <span>PCB design</span>
+            <span>Data acquisition</span>
+            <span>Drivetrain</span>
+          </div>
+        </div>
+
+        <button class="project-open" type="button" data-project="BAJA1">
+          View project <span aria-hidden="true">+</span>
         </button>
-      </h3>
-
-      <p>Replace this with your short project description.</p>
-
-      <div class="tags">
-        <span>ESP32</span>
-        <span>PCB layout</span>
-        <span>Embedded</span>
       </div>
-    </div>
-
-    <button class="project-open" type="button" data-project="esp32test">
-      View project <span aria-hidden="true">+</span>
-    </button>
-  </div>
-</article>
+    </article>
+      <!-- down to here -->
+      <!-- Add more project cards following the same structure as above -->
       </div>
     </section>
 
