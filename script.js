@@ -11,12 +11,12 @@ const PORTFOLIO = {
 
 const PROJECTS = {
   baja: {
-    title: "Baja SAE drivetrain DAQ PCB",
+    title: "Ba SAE drivetrain DAQ PCB",
     category: "PCB design / Data acquisition",
     image: "assets/baja-board.svg",
     overview: "A drivetrain data acquisition PCB project for Baja SAE. This portfolio entry is ready for your actual design decisions, documentation, and test results.",
     prompts: ["Your role and the drivetrain measurements the board was designed to collect.", "The sensor interfaces, controller, power architecture, and PCB constraints you actually used.", "Photos, schematics, and verified bench or vehicle test results."],
-    tags: ["PCB design", "Data acquisition", "Baja SAE"]
+    tags: ["PCB design", "Data acquisition", "Baja SA"]
   },
   esp32: {
     title: "ESP32 business card PCB",
@@ -25,7 +25,19 @@ const PROJECTS = {
     overview: "An ESP32-based business card PCB. Use this entry to show how the physical design and embedded hardware fit together in a compact format.",
     prompts: ["The exact ESP32 variant, board dimensions, and your intended functionality.", "Your own schematic, layout decisions, firmware, and power approach.", "A photo of the actual board and a verified demonstration of what it does."],
     tags: ["ESP32", "Business card PCB", "Embedded"]
-  }
+  },
+   esp32test: {
+  title: "ESP32 test project",
+  category: "PCB design / Embedded hardware",
+  image: "assets/esp32-card.svg",
+  overview: "Replace this with your new project's full description.",
+  prompts: [
+    "Describe your role in the project.",
+    "Explain your hardware and design decisions.",
+    "Describe your testing and results."
+  ],
+    tags: ["ESP32", "PCB layout", "Embedded"]
+  },
 };
 
 const dialog = document.querySelector("#detail-dialog");
@@ -80,7 +92,24 @@ document.querySelectorAll("[data-project]").forEach(button => {
   button.addEventListener("click", () => {
     const key = button.dataset.project;
     const project = PROJECTS[key];
-    showDialog(`<p class="dialog-eyebrow">${escapeHTML(project.category)}</p><h2 id="dialog-title">${escapeHTML(project.title)}</h2><img class="dialog-image" src="${project.image}" alt="Illustrative project placeholder"><p>${escapeHTML(project.overview)}</p><div class="tags">${project.tags.map(tag => `<span>${escapeHTML(tag)}</span>`).join("")}</div><h3>Complete the project story</h3><ul>${project.prompts.map(prompt => `<li>${escapeHTML(prompt)}</li>`).join("")}</ul><p class="dialog-note">Template note: artwork is illustrative. Project specifications, outcomes, dates, and source links have intentionally been left for you to add.</p>`);
+  showDialog(`
+  <p class="dialog-eyebrow">${escapeHTML(project.category)}</p>
+  <h2 id="dialog-title">${escapeHTML(project.title)}</h2>
+
+  <img class="dialog-image" src="${project.image}"
+       alt="Illustrative project placeholder">
+
+  <p>${escapeHTML(project.overview)}</p>
+
+  <div class="tags">
+    ${project.tags.map(tag => `<span>${escapeHTML(tag)}</span>`).join("")}
+  </div>
+
+  <h3>Project details</h3>
+  <ul>
+    ${project.prompts.map(prompt => `<li>${escapeHTML(prompt)}</li>`).join("")}
+  </ul>
+`);
   });
 });
 
@@ -103,4 +132,24 @@ document.querySelectorAll("[data-contact]").forEach(button => {
   });
 });
 
-if ("IntersectionObserver" in window) { const observer = new IntersectionObserver(entries => { entries.forEach(entry => { if (entry.isIntersecting) { nav.querySelectorAll('a[href^="#"]').forEach(link => { if (link.getAttribute("href") === `#${entry.target.id}`) link.setAttribute("aria-current", "location"); else link.removeAttribute("aria-current"); }); } }); }, {rootMargin:"-15% 0px -60% 0px"}); document.querySelectorAll("main section[id]").forEach(section => observer.observe(section)); }
+if ("IntersectionObserver" in window) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        nav.querySelectorAll('a[href^="#"]').forEach(link => {
+          if (link.getAttribute("href") === "#" + entry.target.id) {
+            link.setAttribute("aria-current", "location");
+          } else {
+            link.removeAttribute("aria-current");
+          }
+        });
+      }
+    });
+  }, {
+    rootMargin: "-15% 0px -60% 0px"
+  });
+
+  document.querySelectorAll("main section[id]").forEach(section => {
+    observer.observe(section);
+  });
+}
